@@ -1,3 +1,8 @@
+<a href="https://git.io/typing-svg">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1000&color=800080&center=true&vCenter=true&width=700&lines=Welcome+to+my+profile!;Backend+Developer" alt="Typing SVG" />
+</a>
+
+
 ## Olá, eu sou o Gabriel Francklin 🤓
 
 ## 🚀 Sobre Mim
@@ -32,21 +37,20 @@
 <img src="https://skillicons.dev/icons?i=git,github,vscode" />
 </p>
 
-<p align="right">
-<img src="https://discord.com/channels/@me/1074848006765023283/1587899575476289588" alt="Prog GIF" width="500" />
+
+
+## ⭐ GitHub Stats
+
+<p align="center">
+
+<img height="180em" src="https://github-readme-stats-fast.vercel.app/api?username=francklin-gb&show_icons=true&theme=dracula&hide_border=true"/>
+
+<img height="180em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=francklin-gb&layout=compact&theme=dracula&hide_border=true"/>
+
 </p>
 
-<!--
-**francklin-gb/francklin-gb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<picture align="center">
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mari4souza/mari4souza/output/github-contribution-grid-snake-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mari4souza/mari4souza/output/github-contribution-grid-snake.svg">
+<img align="center" src="https://raw.githubusercontent.com/mari4souza/mari4souza/output/github-contribution-grid-snake.svg">
+</picture>

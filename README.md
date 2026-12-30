@@ -57,3 +57,8 @@
 
 </p>
 
+<div align="center">
+
+ *“Dominar a própria mente vale mais do que vencer mil batalhas”* 
+
+</div>

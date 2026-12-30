@@ -5,11 +5,11 @@
 
 ## Olá, eu sou o Gabriel Francklin 🤓
 
-## 🚀 Sobre Mim
+## Sobre Mim
 
 <p align="center">
 🎓 Estudante de Ciência da Computação<br>
-🔥 Apaixonado por transformar ideias em soluções reais
+🔥 Apaixonado por tecnologia
 </p>
 
 ## 👨‍💻 Atualmente

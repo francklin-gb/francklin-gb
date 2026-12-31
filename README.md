@@ -1,5 +1,5 @@
 <a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=30&pause=1000&color=800080&center=true&vCenter=true&width=1000&lines=Welcome+to+my+profile!;Backend+Developer" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=30&pause=1000&color=1&center=true&vCenter=true&width=1000&lines=Welcome+to+my+profile!;Backend+Developer" alt="Typing SVG" />
 </a>
 
 
